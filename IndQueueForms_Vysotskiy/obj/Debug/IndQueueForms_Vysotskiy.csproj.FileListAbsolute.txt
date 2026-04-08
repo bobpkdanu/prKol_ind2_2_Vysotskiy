@@ -1,0 +1,10 @@
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\bin\Debug\IndQueueForms_Vysotskiy.exe.config
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\bin\Debug\IndQueueForms_Vysotskiy.exe
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\bin\Debug\IndQueueForms_Vysotskiy.pdb
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.csproj.AssemblyReference.cache
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.Form1.resources
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.Properties.Resources.resources
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.csproj.GenerateResource.cache
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.csproj.CoreCompileInputs.cache
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.exe
+C:\Высоцкий Максим Пр-23\IndQueueForms_Vysotskiy\obj\Debug\IndQueueForms_Vysotskiy.pdb
